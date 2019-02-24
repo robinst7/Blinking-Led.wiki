@@ -1,5 +1,7 @@
 ### Blinking LED
 
+By: Timothy Robinson
+
 In this project I explain how I used a microprocessor to blink an LED in Morse code to spell out S.O.S. [Here](https://youtu.be/GvAYUrzh404) is a video of the finished result. 
 
 ## Needed:
