@@ -1,6 +1,6 @@
 ### Blinking LED
 
-In this project I explain how I used a microprocessor to blink an LED in Morse code to spell out S.O.S. 
+In this project I explain how I used a microprocessor to blink an LED in Morse code to spell out S.O.S. [Here](https://youtu.be/GvAYUrzh404) is a video of the finished result. 
 
 ## Needed:
 1. Arduino Uno R3
@@ -19,4 +19,6 @@ I used a void function called blink that will set Digital pin 12 to high for the
 ![](https://i.imgur.com/7jPE9km.png)
 
 Using a breadboard I wired the LED in series with a 390 Ohm resistor. 
+
+
 
