@@ -9,5 +9,5 @@ Needed:
 4. Breadboard
 
 Code: 
-![](https://imgur.com/UQjPWbc)
+![](https://i.imgur.com/UQjPWbc)
 
